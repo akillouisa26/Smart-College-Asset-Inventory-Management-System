@@ -1,0 +1,29 @@
+.quick-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.quick-card {
+    background: white;
+
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    cursor: pointer;
+}
+
+.quick-card h3 {
+    font-size: 18px;
+}
+
+.quick-card p {
+    font-size: 14px;
+    color: #333;
+}
+
+.quick-card i {
+    font-size: 22px;
+}

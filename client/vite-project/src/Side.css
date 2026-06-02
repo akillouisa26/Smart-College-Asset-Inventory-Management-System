@@ -1,0 +1,67 @@
+.side-navbar {
+    width: 220px;
+    
+    background: #020b56;
+    color: white;
+    display: flex;
+    flex-direction: column;
+   justify-content: space-between;
+   padding: 20px 10px;
+}
+.logo {
+  background: #2957ff;
+  width: 115px;
+  padding: 12px;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 auto 40px;
+}
+.menu {
+  display: flex;
+  flex-direction: column;
+  
+}
+
+.menu a {
+  text-decoration: none;
+  color: white;
+  font-size: 22px;
+  padding: 12px 15px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.menu a:hover{
+  background: #1e4cff;
+}
+.admin-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 50px;
+  padding: 10px;
+}
+
+.admin-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 15px;
+  background: #d81bff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+}
+
+.admin-text h3 {
+  font-size: 18px;
+}
+
+.admin-text p {
+  font-size: 12px;
+  opacity: 0.8;
+}
