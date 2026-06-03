@@ -2,39 +2,15 @@
   "name": "backend",
   "version": "1.0.0",
   "description": "",
-<<<<<<< HEAD
   "main": "server.js",
-
+  "type": "commonjs",
   "scripts": {
-    "dev": "nodemon server.js"
-  },
-
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-
-  "dependencies": {
-    "cors": "^2.8.5",
-    "dotenv": "^16.4.5",
-    "express": "^4.19.2",
-    "mongoose": "^8.4.1"
-  },
-
-  "devDependencies": {
-    "nodemon": "^3.1.0"
-  }
-}
-=======
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node server.js",
     "dev": "nodemon server.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
   "dependencies": {
     "bcryptjs": "^3.0.3",
     "cors": "^2.8.6",
@@ -46,6 +22,4 @@
   "devDependencies": {
     "nodemon": "^3.1.14"
   }
-  
 }
->>>>>>> e72fea7d87791ca1b526cfd38f3873be71d0e35b
